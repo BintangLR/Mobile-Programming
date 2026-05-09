@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">PM</string>
+    <string name="username">Username</string>
+    <string name="masukkan_username">Masukkan Username</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="ulangi_password">Ulangi Password</string>
+    <string name="fullname">Fullname</string>
+    <string name="masukkan_nama_lengkap">Masukkan Nama Lengkap</string>
+    <string name="register">Register</string>
+    <string name="login_form">Login Form</string>
+    <string name="welcome">Welcome</string>
+</resources>
